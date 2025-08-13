@@ -1,0 +1,58 @@
+body {
+  background-image: url("https://images3.alphacoders.com/600/600155.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Quicksand", sans-serif;
+  color: white;
+}
+
+.custom-container {
+  background-color: rgba(27, 80, 11, 0.55);
+  background-image: url("https://images3.alphacoders.com/600/600155.jpg");
+  padding: 70px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  color: white;
+  text-align: center;
+}
+
+.card {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  border: 2px solid #1f5c07;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.8);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  color: #6fff6f;
+}
+
+.card .btn {
+  background-color: #1f5c07;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  transition: background-color 0.3s;
+  color: white;
+}
+
+.card .btn:hover {
+  background-color: #218838;
+}

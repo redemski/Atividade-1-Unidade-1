@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FLORESTAS</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="container custom-container my-4">
+    <h1 class="display-5 fw-bold">FLORESTAS NO BRASIL</h1>
+  </div>
+
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.RsK27fHq9frQCdFZS9m7IwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Paisagem bonita">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Fotos</h5>
+            <p class="card-text">Fotografias florestais de alta resolução e qualidade, verifique abaixo.</p>
+            <a href="#" class="btn mt-auto" data-bs-toggle="modal" data-bs-target="#galeriaModal">Ver Imagens</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.Ii6P_sSapnCACOQq-sUeRQHaHa?w=626&h=626&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Informações">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Curiosidades</h5>
+            <p class="card-text">Informações interessantes sobre florestas, os tipos e quais estão mais presentes no Brasil.</p>
+            <a href="https://brasilescola.uol.com.br/geografia/florestas.htm" target="_blank" class="btn mt-auto">Ver Curiosidades</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="galeriaModal" tabindex="-1" aria-labelledby="galeriaModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="galeriaModalLabel">Galeria de Fotos</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg" class="img-fluid mb-3" alt="Floresta 1">
+          <img src="https://images.pexels.com/photos/158607/cairn-fog-mystical-background-158607.jpeg" class="img-fluid mb-3" alt="Floresta 2">
+          <img src="https://images.pexels.com/photos/4827/nature-forest-trees-fog.jpeg" class="img-fluid mb-3" alt="Floresta 3">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
